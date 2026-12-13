@@ -1,89 +1,52 @@
-<!-- Hero Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="./image/ChatGPT Image 16 de jun. de 2026, 22_11_56.png" width="100%">
+  <img src="./image/banner.png" width="100%" alt="Allah Macedo Banner">
 </p>
 
-<h1 align="center">
-  Hello, I'm Allah Macedo 👋
-</h1>
-
-<h3 align="center">
-  Front-End Developer
-</h3>
+<h1 align="center">Allah Macedo</h1>
 
 <p align="center">
-  Passionate about web development and continuous learning.<br>
-  Currently improving my front-end skills, mastering development tools, 
-  and building a strong foundation as a software developer.
+  <strong>Full-Stack Web Developer in Progress</strong><br>
+  Construindo aplicações web sólidas com foco em fundamentos, código limpo e resolução de problemas reais.
 </p>
 
----
-
-## 🛠️ Technology Stack
-
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-</p>
-
----
-
-## 💻 Development Environment & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_CLI-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git_Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
-</p>
-
----
-
-## 📚 Current Learning Journey
-
-- 🌱 Improving JavaScript knowledge
-- 🔧 Learning Git & GitHub workflows
-- 💻 Mastering terminal environments and development tools
-- 🚀 Building projects to gain practical experience
-
----
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://github.com/allahmacedo/AllahMacedo/raw/refs/heads/output/github-contribution-grid-snake.svg" alt="Animação da grade de contribuições">
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=allahmacedo&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allahmacedo&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas">
-</p>
----
-
-## 🤝 Connect With Me
-
-<p align="center">
+  <a href="https://www.linkedin.com/in/allah-macedo-1b3613122/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
   <a href="mailto:allah.coder@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  
-  <a href="https://www.linkedin.com/in/allah-macedo-1b3613122/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ---
 
-<p align="center">
-  ⭐ Building my journey one commit at a time.
+### 👨‍💻 Sobre Mim
+
+Desenvolvedor em transição de carreira, focado em dominar a base da engenharia de software antes de abstrações complexas. Atualmente estudo e construo aplicações utilizando **JavaScript puro (ES6+), HTML5, CSS3, Node.js e PostgreSQL**, operando diariamente em ambiente **Linux**.
+
+- 🔭 **Foco atual:** Desenvolvimento Full-Stack, arquitetura de APIs REST e bancos de dados relacionais.
+- 🛠️ **Ambiente:** Fedora Linux, KDE Plasma, Zsh, Git & VS Code.
+- 🎯 **Objetivo:** Buscando oportunidades como Desenvolvedor Júnior (Remoto) para contribuir com código limpo e evolução contínua.
+
+---
+
+### ⚡ Stack & Ferramentas
+
+**Core & Web**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
-
+**Ambiente & Versionamento**
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
