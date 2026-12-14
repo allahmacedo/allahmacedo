@@ -3,7 +3,7 @@
   <img src="./image/banner.png" width="100%" alt="Allah Macedo Banner">
 </p>
 
-<h1 align="center">Allah Macedo</h1>
+<h1 align="center">Allah Neto</h1>
 
 <p align="center">
   <strong>Full-Stack Web Developer </strong><br>
