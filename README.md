@@ -6,7 +6,7 @@
 <h1 align="center">Allah Macedo</h1>
 
 <p align="center">
-  <strong>Full-Stack Web Developer in Progress</strong><br>
+  <strong>Full-Stack Web Developer </strong><br>
   Construindo aplicações web sólidas com foco em fundamentos, código limpo e resolução de problemas reais.
 </p>
 
@@ -23,11 +23,9 @@
 
 ### 👨‍💻 Sobre Mim
 
-Desenvolvedor em transição de carreira, focado em dominar a base da engenharia de software antes de abstrações complexas. Atualmente estudo e construo aplicações utilizando **JavaScript puro (ES6+), HTML5, CSS3, Node.js e PostgreSQL**, operando diariamente em ambiente **Linux**.
+Desenvolvedor full-stack focado nos fundamentos da web.
 
-- 🔭 **Foco atual:** Desenvolvimento Full-Stack, arquitetura de APIs REST e bancos de dados relacionais.
-- 🛠️ **Ambiente:** Fedora Linux, KDE Plasma, Zsh, Git & VS Code.
-- 🎯 **Objetivo:** Buscando oportunidades como Desenvolvedor Júnior (Remoto) para contribuir com código limpo e evolução contínua.
+Atualmente construindo aplicações e aprofundando o domínio das bases, operando diariamente em ambiente Linux.
 
 ---
 
