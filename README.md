@@ -51,11 +51,15 @@ Atualmente construindo aplicações e aprofundando o domínio das bases, operand
 
 ---
 
----
-
 ### 📊 Estatísticas
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=allahmacedo&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allahmacedo&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&hide=html,css" alt="Linguagens mais usadas" />
-</p> 
+<table align="center">
+  <tr>
+    <td align="center" width="45%">
+      <img src="./image/stats.svg" width="100%" alt="Estatísticas do GitHub de Allah Neto" />
+    </td>
+    <td align="center" width="55%">
+      <img src="./image/top-langs.svg" width="100%" alt="Linguagens mais usadas" />
+    </td>
+  </tr>
+</table>
