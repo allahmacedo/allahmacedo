@@ -23,6 +23,7 @@ jobs:
           filename: image/stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
           base: repositories, activity
+          base_skip: header
           config_timezone: America/Sao_Paulo
           config_display: compact
           plugin_languages: no
