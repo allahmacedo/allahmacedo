@@ -20,7 +20,7 @@ jobs:
       - name: Generate GitHub Stats Card
         uses: lowlighter/metrics@latest
         with:
-          filename: ./image/github-metrics.svg
+          filename: image/github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, activity, community, repositories, metadata
           config_timezone: America/Sao_Paulo
