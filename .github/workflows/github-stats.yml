@@ -20,18 +20,30 @@ jobs:
       - name: Generate GitHub Stats Card
         uses: lowlighter/metrics@latest
         with:
-          filename: image/github-metrics.svg
+          filename: image/stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          base: header, activity, community, repositories, metadata
+          base: header, repositories, activity
           config_timezone: America/Sao_Paulo
-          config_display: regular
-          config_order: base.header, base.repositories, languages, base.activity
-          plugin_languages: yes
-          plugin_languages_ignored: html, css
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
+          config_display: compact
+          plugin_languages: no
+          plugin_isocalendar: no
           template: classic
           committer_branch: main
           committer_message: "chore: update github stats [skip ci]"
+
+      - name: Generate Top Languages Card
+        uses: lowlighter/metrics@latest
+        with:
+          filename: image/top-langs.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header
+          config_timezone: America/Sao_Paulo
+          config_display: compact
+          plugin_languages: yes
+          plugin_languages_ignored: html, css
+          plugin_languages_limit: 5
+          plugin_languages_sections: most-used
+          plugin_isocalendar: no
+          template: classic
+          committer_branch: main
+          committer_message: "chore: update top langs [skip ci]"
