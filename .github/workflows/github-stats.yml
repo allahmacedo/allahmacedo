@@ -1,0 +1,37 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    # Executa todos os dias às 03:00 UTC (00:00 horário de Brasília)
+    - cron: "0 3 * * *"
+  workflow_dispatch: # Permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Stats Card
+        uses: lowlighter/metrics@latest
+        with:
+          filename: ./image/github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Sao_Paulo
+          config_display: regular
+          config_order: base.header, base.repositories, languages, base.activity
+          plugin_languages: yes
+          plugin_languages_ignored: html, css
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          template: classic
+          committer_branch: main
+          committer_message: "chore: update github stats [skip ci]"
