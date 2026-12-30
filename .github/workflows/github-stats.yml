@@ -22,7 +22,7 @@ jobs:
         with:
           filename: image/stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          base: header, repositories, activity
+          base: repositories, activity
           config_timezone: America/Sao_Paulo
           config_display: compact
           plugin_languages: no
@@ -36,7 +36,6 @@ jobs:
         with:
           filename: image/top-langs.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          base: header
           config_timezone: America/Sao_Paulo
           config_display: compact
           plugin_languages: yes
