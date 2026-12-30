@@ -23,11 +23,12 @@ jobs:
           filename: image/stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
           base: repositories, activity
-          base_skip: header
           config_timezone: America/Sao_Paulo
           config_display: compact
           plugin_languages: no
           plugin_isocalendar: no
+          extras_css: |
+            section:first-of-type { display: none; }
           template: classic
           committer_branch: main
           committer_message: "chore: update github stats [skip ci]"
